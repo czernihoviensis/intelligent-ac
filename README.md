@@ -1,12 +1,18 @@
-# Room AC Control
+# Intelligent AC
 
-Room AC Control is a Home Assistant project for controlling an air conditioner from a room temperature sensor, with a matching Lovelace card.
+<img src="https://solvise.eu/wp-content/uploads/2022/07/cropped-IMG_20220609_032549-crop-192x192.jpg" alt="Solvise logo" width="72" height="72">
+
+**A [Solvise](https://solvise.eu/) project.**
+
+Intelligent AC is a Home Assistant project for controlling an air conditioner from a room temperature sensor, with a matching Lovelace card.
 
 **Status** · Design in progress. Installation instructions will follow the first testable release.
 
+The planned integration domain is `intelligent_ac`. The matching dashboard package will be named **Intelligent AC Card**.
+
 ## Setup
 
-Add Room AC Control under **Settings → Devices & services** and choose the existing air conditioner entity. Select a room temperature sensor to enable smart regulation. The card can also operate a compatible air conditioner directly with its built-in temperature reading. A door or window contact and an electricity meter are optional extensions.
+Add Intelligent AC under **Settings → Devices & services** and choose the existing air conditioner entity. Select a room temperature sensor to enable smart regulation. The card can also operate a compatible air conditioner directly with its built-in temperature reading. A door or window contact and an electricity meter are optional extensions.
 
 ## Compatibility
 
